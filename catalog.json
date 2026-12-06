@@ -2,15 +2,15 @@
   "version": 1,
   "count": 10,
   "faces": [
-    {"id": "1005", "name": "Digital 1005", "sizeBytes": 128262, "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1005.png", "bin": "dials/1005.bin"},
-    {"id": "1007", "name": "Digital 1007", "sizeBytes": 163252, "fields": "HR,MIN,DAY,HR_BPM,STEPS", "preview": "previews/1007.png", "bin": "dials/1007.bin"},
-    {"id": "1009", "name": "Digital 1009", "sizeBytes": 96316, "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1009.png", "bin": "dials/1009.bin"},
-    {"id": "1011", "name": "Digital 1011", "sizeBytes": 439040, "fields": "HR,MIN,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1011.png", "bin": "dials/1011.bin"},
-    {"id": "1013", "name": "Digital 1013", "sizeBytes": 241194, "fields": "HR,MIN,DAY", "preview": "previews/1013.png", "bin": "dials/1013.bin"},
-    {"id": "1083", "name": "Digital 1083", "sizeBytes": 101064, "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1083.png", "bin": "dials/1083.bin"},
-    {"id": "1085", "name": "Digital 1085", "sizeBytes": 129968, "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1085.png", "bin": "dials/1085.bin"},
-    {"id": "1087", "name": "Digital 1087", "sizeBytes": 152158, "fields": "HR,MIN,MON,DAY,STEPS", "preview": "previews/1087.png", "bin": "dials/1087.bin"},
-    {"id": "1089", "name": "Digital 1089", "sizeBytes": 204254, "fields": "HR,MIN,DAY,STEPS,BAT", "preview": "previews/1089.png", "bin": "dials/1089.bin"},
-    {"id": "1093", "name": "Digital 1093", "sizeBytes": 183518, "fields": "HR,MIN,DAY,HR_BPM,STEPS", "preview": "previews/1093.png", "bin": "dials/1093.bin"}
+    {"id": "1005", "name": "Digital 1005", "sizeBytes": 128286, "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1005.png", "bin": "dials/1005.bin"},
+    {"id": "1007", "name": "Digital 1007", "sizeBytes": 163276, "fields": "HR,MIN,DAY,HR_BPM,STEPS", "preview": "previews/1007.png", "bin": "dials/1007.bin"},
+    {"id": "1009", "name": "Digital 1009", "sizeBytes": 96340, "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1009.png", "bin": "dials/1009.bin"},
+    {"id": "1011", "name": "Digital 1011", "sizeBytes": 439064, "fields": "HR,MIN,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1011.png", "bin": "dials/1011.bin"},
+    {"id": "1013", "name": "Digital 1013", "sizeBytes": 241218, "fields": "HR,MIN,DAY", "preview": "previews/1013.png", "bin": "dials/1013.bin"},
+    {"id": "1083", "name": "Digital 1083", "sizeBytes": 101088, "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1083.png", "bin": "dials/1083.bin"},
+    {"id": "1085", "name": "Digital 1085", "sizeBytes": 129992, "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT", "preview": "previews/1085.png", "bin": "dials/1085.bin"},
+    {"id": "1087", "name": "Digital 1087", "sizeBytes": 227890, "fields": "HR,MIN,MON,DAY,STEPS", "preview": "previews/1087.png", "bin": "dials/1087.bin"},
+    {"id": "1089", "name": "Digital 1089", "sizeBytes": 204278, "fields": "HR,MIN,DAY,STEPS,BAT", "preview": "previews/1089.png", "bin": "dials/1089.bin"},
+    {"id": "1093", "name": "Digital 1093", "sizeBytes": 183542, "fields": "HR,MIN,DAY,HR_BPM,STEPS", "preview": "previews/1093.png", "bin": "dials/1093.bin"}
   ]
 }
