@@ -85,7 +85,7 @@
     {
       "id": "2001",
       "name": "Nike Volt Sport",
-      "sizeBytes": 120670,
+      "sizeBytes": 120398,
       "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT",
       "preview": "previews/2001.png",
       "bin": "dials/2001.bin"
@@ -93,7 +93,7 @@
     {
       "id": "2002",
       "name": "Digi 2000 LCD",
-      "sizeBytes": 179996,
+      "sizeBytes": 210830,
       "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT",
       "preview": "previews/2002.png",
       "bin": "dials/2002.bin"
@@ -101,7 +101,7 @@
     {
       "id": "2003",
       "name": "Tactical Orange LCD",
-      "sizeBytes": 161064,
+      "sizeBytes": 191080,
       "fields": "HR,MIN,DAY,HR_BPM,STEPS,BAT",
       "preview": "previews/2003.png",
       "bin": "dials/2003.bin"
@@ -109,7 +109,7 @@
     {
       "id": "2004",
       "name": "Cyan LCD Sport",
-      "sizeBytes": 122262,
+      "sizeBytes": 123694,
       "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT",
       "preview": "previews/2004.png",
       "bin": "dials/2004.bin"
@@ -117,7 +117,7 @@
     {
       "id": "2005",
       "name": "Retro Light LCD",
-      "sizeBytes": 133214,
+      "sizeBytes": 138520,
       "fields": "HR,MIN,MON,DAY,HR_BPM,STEPS,BAT",
       "preview": "previews/2005.png",
       "bin": "dials/2005.bin"
